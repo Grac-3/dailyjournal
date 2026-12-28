@@ -269,8 +269,8 @@ include "koneksi.php";
             />
           </div>
           <div class="p-md-5 text-sm-start">
-            <h3 class="lead">A11.2023.12345</h3>
-            <h1 class="fw-bold">Aprilyani Nur Safitri</h1>
+            <h3 class="lead">A11.2025.16141</h3>
+            <h1 class="fw-bold">Graciela Ananda Sekarningrum</h1>
             Program Studi Teknik Informatika<br />
             <a href="https://dinus.ac.id/" class="fw-bold text-decoration-none"
               >Universitas Dian Nuswantoro</a
@@ -293,7 +293,7 @@ include "koneksi.php";
           ><i class="bi bi-whatsapp h2 p-2"></i
         ></a>
       </div>
-      <div>Aprilyani Nur Safitri &copy; 2023</div>
+      <div>Graciela Ananda Sekarningrum &copy; 2025</div>
     </footer>
     <!-- footer end -->
 
