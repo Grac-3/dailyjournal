@@ -141,16 +141,16 @@ include "koneksi.php";
         <div id="carouselExample" class="carousel slide">
           <div class="carousel-inner">
             <div class="carousel-item active">
-              <img src="img/gal1.jpg" class="d-block w-100" alt="..." />
+              <img src="img/audit.jpg" class="d-block w-100" alt="..." />
             </div>
             <div class="carousel-item">
-              <img src="img/gal2.jpg" class="d-block w-100" alt="..." />
+              <img src="img/kelompokbel.jpg" class="d-block w-100" alt="..." />
             </div>
             <div class="carousel-item">
-              <img src="img/gal4.jpg" class="d-block w-100" alt="..." />
+              <img src="img/perpus.jpg" class="d-block w-100" alt="..." />
             </div>
             <div class="carousel-item">
-              <img src="img/gal5.jpg" class="d-block w-100" alt="..." />
+              <img src="img/taman.jpg" class="d-block w-100" alt="..." />
             </div>
           </div>
           <button
