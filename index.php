@@ -81,7 +81,7 @@ include "koneksi.php";
     <section id="hero" class="text-center p-5 bg-danger-subtle text-sm-start">
       <div class="container">
         <div class="d-sm-flex flex-sm-row-reverse align-items-center">
-          <img src="img/banner.jpg" class="img-fluid" width="300" />
+          <img src="img/logopbw.jpg" class="img-fluid" width="300" />
           <div>
             <h1 class="fw-bold display-4">
               Create Memories, Save Memories, Everyday
