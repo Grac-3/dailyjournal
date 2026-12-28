@@ -8,7 +8,10 @@ include "koneksi.php";
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1" />
     <title>My Daily Journal</title>
-    <link rel="icon" href="img/logopbw.jpg" />
+    <a class="navbar-brand" href="#">
+  <img src="img/logopbw.jpg" alt="Logo" height="40" class="me-2 align-middle">
+  My Daily Journal
+</a>
     <link
       rel="stylesheet"
       href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.1/font/bootstrap-icons.css"

@@ -18,7 +18,7 @@ if (isset($_SESSION['username'])) {
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1" />
     <title>Login | My Daily Journal</title>
-    <link rel="icon" href="img/logo.png" />
+    <link rel="icon" href="img/logopbw.jpg" />
     <link
       rel="stylesheet"
       href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.13.2/font/bootstrap-icons.min.css"
