@@ -263,7 +263,7 @@ include "koneksi.php";
         <div class="d-sm-flex align-items-center justify-content-center">
           <div class="p-3">
             <img
-              src="img/profil.png"
+              src="img/logopfp.jpeg"
               class="rounded-circle border shadow"
               width="300"
             />
